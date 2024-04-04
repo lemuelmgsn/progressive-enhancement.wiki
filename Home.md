@@ -42,4 +42,4 @@ Ik heb met JS geprobeerd om de buttons te maken waarmee je naar de volgende arti
 
 ## Op welke browsers/devices heb ik getest?
 
-Ik heb getest op Google Chrome en Firefox en op beide browsers werken alle componenten die ik heb gemaakt. Ook heb ik het getest op een oude mobiel (intel inside OP revolution) en alles werkte prima.
+Ik heb getest op Google Chrome en Firefox en op beide browsers werken alle componenten die ik heb gemaakt. Ook heb ik het getest op een oude mobiel (intel inside OP revolution), een e-reader en Ipod touch. Op de oude mobiel werkte alles prima. Op de e-reader werkte alleen de `<details>` zoals ik had gewild, de toggle button die werkte helaas niet. Daarmee kreeg ik als feedback om dan @supports te gebruiken voor als een apparaat wel de nieuwste dingen ondersteund en om dan gewoon een checkbox te tonen. Tot slot werkte de carrousel niet dus toonde het alleen alle articles onder elkaar. Op de Ipod touch geldde bijna alles hetzelfde.
