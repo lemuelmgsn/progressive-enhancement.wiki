@@ -32,7 +32,7 @@ Ik heb hiervoor ook geen JS gebruikt
 
 ### Carrousel:
 
-De html bestaat uit een <section> met meerdere <articles> met daarbinnen <blockquotes>
+De html bestaat uit een `<section>` met meerdere `<articles>` met daarbinnen `<blockquotes>`
 
 Met css heb ik de section display flex gegeven zodat ze naast elkaar komen te staan met daarbij een overflow: auto zodat je kunt scrollen. Ook heb ik het een scroll-snap-type: x mandatory gegeven zodat het op de x-axis altijd naar het midden snapt. De articles heb ik een eigen hoogte/breedte gegeven met een eigen kleur en tot slot een scroll-snap-align: center zodat het scrollen gecentreerd word.
 
