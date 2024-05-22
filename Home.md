@@ -13,7 +13,7 @@
 
 ### Toggle button:
 
-De html bestaat uit een container met daarin een <input type = checkbox> en een label met de class name 'button'.
+De html bestaat uit een container met daarin een `<input type = checkbox>` en een label met de class name 'button'.
 
 Met css heb ik de button een before gegeven waarmee ik een bolletje kan maken voor het knopje. Daarna heb ik input:checked gedaan met transform: translateX(100px) zodat het bolletje naar de rechterkant verschuift als je erop klikt. Tot slot heb ik met transition: 0.2s een kleine animatie gemaakt.
 
